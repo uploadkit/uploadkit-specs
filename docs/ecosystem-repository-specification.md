@@ -131,6 +131,7 @@ Must never include:
 * Django code
 * FastAPI code
 * Flask code
+* Odoo code
 * Framework adapters
 * Image processing
 * PDF parsing
@@ -188,6 +189,29 @@ Integrates UploadKit with Flask.
 Only Flask integration.
 
 Nothing else.
+
+---
+
+# uploadkit-odoo
+
+Purpose
+
+Integrates UploadKit with Odoo (17 and 18).
+
+Owns only:
+
+* Werkzeug / Odoo request adapters
+* Odoo / Werkzeug response helpers
+* Odoo configuration and thin service / HTTP wiring
+* Odoo documentation
+
+Must never implement:
+
+* validators
+* policies
+* upload logic
+* security checks
+* storage providers
 
 ---
 
